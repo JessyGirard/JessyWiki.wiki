@@ -28,7 +28,9 @@ Think of it as a living portfolio with personality — equal parts **knowledge b
 
 ---
 
-[🏠 Back to Home](Home)  [Next → Dev Café](Cafe)
+[![🏠 Back to Home](https://img.shields.io/badge/🏠-Back_to_Home-blue?style=for-the-badge)](Home) [![Next → Dev Café](https://img.shields.io/badge/Next-→_Dev_Café-green?style=for-the-badge)](Cafe)
+
+
 
 
 
