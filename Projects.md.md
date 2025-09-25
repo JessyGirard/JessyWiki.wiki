@@ -16,3 +16,11 @@ Here’s where I showcase key repos and experiments — each one an “attractio
 ---
 
 ✨ *More projects will be added as new rides open up in the park.*
+
+
+---
+
+[🏠 Back to Home](Home)  
+
+[Next → About](About)
+
