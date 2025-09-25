@@ -20,7 +20,7 @@ Here’s where I showcase key repos and experiments — each one an “attractio
 
 ---
 
-[![Back to Home](https://img.shields.io/badge/🏠-Back_to_Home-blue)](Home)  
-[![Next → About](https://img.shields.io/badge/Next-→_About-green)](About)
+[![Back to Home](https://img.shields.io/badge/🏠-Back_to_Home-blue)](Home)   [![Next → About](https://img.shields.io/badge/Next-→_About-green)](About)
+
 
 
