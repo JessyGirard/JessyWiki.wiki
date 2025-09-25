@@ -1,16 +1,28 @@
-# 🎡 Welcome to JessyWiki 🌍
+# 🎡 Welcome to JessyWiki 🌍✨
 
-JessyWiki is my **global developer wiki hub** — a central place where all my projects, code snippets, and experiments come together.  
+Step right in! JessyWiki is not just a wiki — it’s my **global developer theme park**,  
+a place where projects become attractions, ideas turn into rides, and curiosity never stops spinning 🎢.  
 
-This is meant to be more than documentation: it’s a **playful theme park for code and ideas 💡**.  
-
----
-
-## 🚀 Explore
-- Visit the **_Sidebar** for navigation.  
-- Dive into projects like [Snippets](https://github.com/JessyGirard/snippets) and [QuoteGenie](https://github.com/JessyGirard/QuoteGenie).  
-- Expect new “rides” and attractions to appear as I keep building.  
+Here, you’ll find more than code. You’ll find **personality, play, and purpose**:  
+- A workshop of tools and experiments 🛠️  
+- A stage for creativity and storytelling 🎭  
+- A café where ideas are shared over digital coffee ☕  
 
 ---
 
-✨ *JessyWiki is alive and growing — come back often to see what’s new.*
+## 🗺️ Your Map of the Park
+
+- 🛠️ [Projects Pavilion](Projects) → Explore my repos and experiments, each one an attraction.  
+- 🎭 [About Pavilion](About) → Discover the story and mission behind JessyWiki.  
+- ☕ [Dev Café](Cafe) → Take a break, share ideas, and enjoy the community vibe.  
+
+---
+
+## 🎟️ Ready to Begin?  
+
+[![Enter the Park → Projects](https://img.shields.io/badge/Enter_the_Park-→_Projects-green?style=for-the-badge)](Projects)  
+
+---
+
+✨ **JessyWiki is alive and always growing.**  
+Come back often — the rides will only get bigger, brighter, and wilder 🎆.  
