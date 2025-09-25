@@ -26,6 +26,7 @@ Here, you’ll find more than code. You’ll find **personality, play, and purpo
 
 [![🎫 Enter the Park → Projects](https://img.shields.io/badge/🎫_Enter_the_Park-→_Projects-gold?style=for-the-badge)](Projects)
 
+
 ---
 
 ✨ **JessyWiki is alive and always growing.**  
