@@ -24,6 +24,9 @@ Here, you’ll find more than code. You’ll find **personality, play, and purpo
 
 ## 🎟️ Ready to Begin?  
 
+[![🎫 Enter the Park → Projects](https://img.shields.io/badge/🎫_Enter_the_Park-→_Projects-gold?style=for-the-badge)](Projects)
+
+
 [![Enter the Park → Projects](https://img.shields.io/badge/Enter_the_Park-→_Projects-green?style=for-the-badge)](Projects)  
 
 ---
