@@ -1,5 +1,4 @@
-                                                                                         [🏠 Back to Home](Home)  
-
+                                                                                        
 # 🎭 About JessyWiki
 
 Welcome to the **About Pavilion** of JessyWiki 🎡🌍.  
