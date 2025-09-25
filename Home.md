@@ -16,6 +16,10 @@ Here, you’ll find more than code. You’ll find **personality, play, and purpo
 - 🎭 [About Pavilion](About) → Discover the story and mission behind JessyWiki.  
 - ☕ [Dev Café](Cafe) → Take a break, share ideas, and enjoy the community vibe.  
 
+### 🚀 Quick Jumps (Repos)
+- 📚 [Snippets Repo](https://github.com/JessyGirard/Snippets) – Python/Flask/SQL/JSON snippets for learning and reuse.
+- 🧙‍♂️ [QuoteGenie Repo](https://github.com/JessyGirard/QuoteGenie) – A playful quote generator with personality.
+
 ---
 
 ## 🎟️ Ready to Begin?  
