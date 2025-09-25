@@ -1,3 +1,5 @@
+                                                              [🏠 Back to Home](Home)  
+
 # 🎭 About JessyWiki
 
 Welcome to the **About Pavilion** of JessyWiki 🎡🌍.  
@@ -6,7 +8,7 @@ This space is where I share the story behind the wiki — why it exists, and wha
 
 
 
-[🏠 Back to Home](Home)  
+
 JessyWiki is my **global developer wiki**:  
 - A theme park for recruiters and devs 🛠️🎢  
 - A showcase of my projects, skills, and experiments 🚀  
