@@ -6,3 +6,7 @@
 - [🛠️ Projects](Projects)
 - [👤 About Me](About)
 - [💡 Dev Café](Cafe)
+
+---
+
+[![Back to Home](https://img.shields.io/badge/🏰-Back_to_Home-blue?style=for-the-badge)](Home)
